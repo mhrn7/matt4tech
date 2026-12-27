@@ -67,7 +67,7 @@ export default function Home() {
     description: siteConfig.description,
     email: siteConfig.email,
     areaServed: { "@type": "Country", name: "United States" },
-    priceRange: "From $399/month",
+    priceRange: `From $${siteConfig.managementFrom}/month`,
     sameAs: [siteConfig.instagram, siteConfig.facebook],
     founder: { "@type": "Person", name: siteConfig.author },
   }

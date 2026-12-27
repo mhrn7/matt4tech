@@ -14,7 +14,7 @@ export const faqs = [
   },
   {
     q: "How much does it cost?",
-    a: "Management starts at $399/month. Your ad budget is separate and paid directly to Google. I recommend at least $30/day so the campaign has enough data to optimize.",
+    a: "Management starts at $299/month. The final price depends on your market and the services you need. Your ad budget is separate and paid directly to Google. I recommend at least $30/day so the campaign has enough data to optimize.",
   },
   {
     q: "What do I get in the free audit?",

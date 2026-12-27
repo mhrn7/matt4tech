@@ -3,7 +3,7 @@ export const siteConfig = {
   url: "https://www.matt4tech.site",
   tagline: "Google Ads for Independent Repair Shops in the US",
   description:
-    "Policy-aware Google Ads for independent phone and electronics repair shops in the US. Fewer disapprovals, a top spot in local searches and real calls you can track. Management from $399/month.",
+    "Policy-aware Google Ads for independent phone and electronics repair shops in the US. Fewer disapprovals, a top spot in local searches and real calls you can track. Management from $299/month.",
   author: "Matt Neves",
   email: "contact@matt4tech.site",
   phone: "+55 61 99960-1534",
@@ -12,7 +12,7 @@ export const siteConfig = {
   instagram: "https://www.instagram.com/matt4tech_of/",
   instagramHandle: "@matt4tech_of",
   facebook: "https://facebook.com/profile.php?id=61582748831455",
-  managementFrom: 399,
+  managementFrom: 299,
   // Google tag IDs (public by design). Leave empty to disable a tag.
   gaMeasurementId: "G-VHDR8W7DE8",
   googleAdsId: "",
