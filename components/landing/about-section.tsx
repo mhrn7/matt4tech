@@ -3,7 +3,7 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
 import { faComments, faScrewdriverWrench, faGlobe } from "@fortawesome/free-solid-svg-icons"
 
 const bullets = [
-  { icon: faComments, text: "Direct founder communication" },
+  { icon: faComments, text: "Clear, direct communication" },
   { icon: faScrewdriverWrench, text: "Repair-shop-specific experience" },
   { icon: faGlobe, text: "Transparent remote operation" },
 ]
@@ -40,9 +40,8 @@ export function AboutSection() {
               the policy issues, search behavior and budget limits that make this market different.
             </p>
             <p>
-              Matt4Tech is a small, remote, founder-led operation based in Brazil. That means you don&apos;t get
-              passed between account managers: the person who builds your campaign is the same person who answers
-              your messages and sends your reports.
+              Matt4Tech works remotely from Brazil with repair shops across the US. You always know what is being done in
+              your account, why it is being done and what comes next.
             </p>
             <p>
               My goal is simple: keep your ads running, keep your shop at the top of local searches and show you

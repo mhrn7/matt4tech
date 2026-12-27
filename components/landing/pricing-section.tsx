@@ -23,7 +23,7 @@ const services = [
   { icon: faWindowMaximize, title: "Landing Pages", text: "One page, one job: get the customer to contact you." },
   { icon: faGlobe, title: "Websites & SEO", text: "A fast site built to be found and trusted locally." },
   { icon: faFilter, title: "Conversion Funnels", text: "A clear path from the search to your front counter." },
-  { icon: faHeadset, title: "Direct WhatsApp Support", text: "Talk straight to Matt, the person running your account." },
+  { icon: faHeadset, title: "Direct WhatsApp Support", text: "Questions about your ads? Send a message and get a clear answer." },
 ]
 
 const goodFit = [
@@ -50,7 +50,8 @@ export function PricingSection() {
               You Fix Phones. <span className="text-primary">I&apos;ll Make Yours Ring.</span>
             </h2>
             <p className="text-muted-foreground text-base md:text-lg leading-relaxed mb-8">
-              Google Ads, your Business Profile, landing pages and tracking. Planned and run by one specialist.
+              Google Ads, your Business Profile, landing pages and tracking,
+              all working together to bring more local repairs to your counter.
             </p>
 
             <div className="border border-primary bg-primary/5 p-6 md:p-8 mb-6">

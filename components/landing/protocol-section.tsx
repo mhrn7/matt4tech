@@ -26,7 +26,7 @@ const steps = [
   {
     number: "05",
     title: "Weekly Optimization and Reports",
-    text: "Every week I cut bad searches, adjust bids and budget, and you get a simple report with your numbers. You talk directly to me.",
+    text: "Every week I cut bad searches, adjust bids and budget, and you get a simple report with your numbers.",
   },
 ]
 

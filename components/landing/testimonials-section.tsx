@@ -6,7 +6,7 @@ const stats = [
   { value: "4X", text: "More quality leads reported by Just Phone after the new campaigns." },
   { value: "Top of Google", text: "Clients see their shop at the top of local searches for their services." },
   { value: "Weekly", text: "Search terms, bids and budget reviewed every week, not once a month." },
-  { value: "1 Person", text: "You talk directly to Matt, the person managing your account. No hand-offs." },
+  { value: "Direct Contact", text: "Questions, changes or new ideas? Message Matt on WhatsApp or by email." },
 ]
 
 const testimonials = [

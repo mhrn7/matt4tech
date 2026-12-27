@@ -30,7 +30,7 @@ export const faqs = [
   },
   {
     q: "Who will manage my account?",
-    a: "I do, personally. Matt4Tech is a founder-led remote operation based in Brazil, and you talk directly to the person managing your campaigns by WhatsApp or email.",
+    a: "I do. Matt4Tech is a remote operation based in Brazil, focused on repair shops, and you can reach me by WhatsApp or email whenever you have a question.",
   },
 ]
 
