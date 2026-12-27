@@ -16,14 +16,14 @@ const testimonials = [
     quote: "Now we can see our shop at the top of Google all the time, and our quality leads have gone up 4X.",
   },
   {
-    name: "Amjad A.",
-    company: "Cellphone Express",
+    name: "Ahmmjad",
+    company: "CP Express, Orlando",
     quote:
       "What gave me the most peace of mind was Matt's transparency. He is always proactive in solving problems as they come up and keeps our shop at the top of Google.",
   },
   {
     name: "Belen L.",
-    company: "Techy Doral",
+    company: "Techy, Miami",
     quote: "High-quality service. It has truly made a difference for us at Techy.",
   },
 ]
