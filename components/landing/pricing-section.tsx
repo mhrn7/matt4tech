@@ -47,11 +47,10 @@ export function PricingSection() {
               What I Run For You
             </p>
             <h2 className="font-[var(--font-outfit)] text-3xl md:text-5xl font-black uppercase mb-5 text-balance">
-              Your Shop on Google. <span className="text-primary">Run by a Human.</span>
+              You Fix Phones. <span className="text-primary">I&apos;ll Make Yours Ring.</span>
             </h2>
             <p className="text-muted-foreground text-base md:text-lg leading-relaxed mb-8">
-              Ads, profile, pages and tracking working together, planned and managed by a real specialist. AI helps me
-              work faster. It doesn&apos;t make the decisions.
+              Google Ads, your Business Profile, landing pages and tracking. Planned and run by one specialist.
             </p>
 
             <div className="border border-primary bg-primary/5 p-6 md:p-8 mb-6">
